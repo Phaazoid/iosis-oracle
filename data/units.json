@@ -1,0 +1,28 @@
+{
+  "units": [
+    {
+      "id": "aster", "name": "Aster",
+      "stats": { "mhp": 20, "str": 5, "ldr": 3, "wil": 20, "dex": 8, "per": 2 },
+      "innate_abilities": [],
+      "aura": { "water": 1 }
+    },
+    {
+      "id": "bram", "name": "Bram",
+      "stats": { "mhp": 20, "str": 8, "ldr": 7, "wil": 4, "dex": 12, "per": 4 },
+      "innate_abilities": ["Rushdown"],
+      "aura": { "air": 2 }
+    },
+    {
+      "id": "celest", "name": "Celest",
+      "stats": { "mhp": 20, "str": 2, "ldr": 6, "wil": 20, "dex": 4, "per": 12 },
+      "innate_abilities": [],
+      "aura": { "fire": 2, "earth": 1, "aether": 3 }
+    },
+    {
+      "id": "dorian", "name": "Dorian",
+      "stats": { "mhp": 12, "str": 1, "ldr": 4, "wil": 20, "dex": 8, "per": 7 },
+      "innate_abilities": [],
+      "aura": { "aether": 5 }
+    }
+  ]
+}
